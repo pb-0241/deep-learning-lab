@@ -1,0 +1,19 @@
+# FireGuard AI - Python dependencies
+# Recommended environment: Python 3.9.25 on Windows
+# PyTorch CUDA 11.8 wheels are provided by the official PyTorch package index.
+--extra-index-url https://download.pytorch.org/whl/cu118
+
+# Deep learning runtime (compatible pair)
+torch==2.0.0+cu118
+torchvision==0.15.1+cu118
+
+# FireGuard AI application and YOLO11
+ultralytics==8.4.102
+opencv-python==4.8.1.78
+PyQt5==5.15.11
+
+# Core supporting packages
+numpy==1.26.4
+Pillow==10.4.0
+PyYAML==6.0.2
+requests==2.32.3

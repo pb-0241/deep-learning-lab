@@ -1,0 +1,3 @@
+﻿timestamp,task_type,source,fire_count,smoke_count,total_count,avg_confidence,result_path,status
+2026-12-05 22:16:33,图片,D:/YOLO11/ultralytics/fire and smoke/valid/images/9_jpg.rf.c01b756fccd04cd416338846f69ca22d.jpg,1,0,1,0.7674,D:\FireGuardAI_GitHub\results\images\20261205_221633_692598_result.jpg,完成
+2026-12-05 22:16:33,图片,D:/YOLO11/ultralytics/fire and smoke/valid/images/9_jpg.rf.c01b756fccd04cd416338846f69ca22d.jpg,1,0,1,0.7674,D:\FireGuardAI_GitHub\results\images\20261205_221633_834663_result.jpg,完成
