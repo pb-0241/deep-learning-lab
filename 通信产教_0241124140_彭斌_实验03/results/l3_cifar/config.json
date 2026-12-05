@@ -1,0 +1,16 @@
+{
+  "epochs": 5,
+  "lr": 0.001,
+  "batch_size": 32,
+  "seed": 42,
+  "device": "cpu",
+  "out": "D:/大三（上）实验/深度学习实验/lab3_result/l3_cifar",
+  "smoke": false,
+  "dataset": "cifar10",
+  "hidden": 16,
+  "data_root": "./data",
+  "download": true,
+  "train_limit": 5000,
+  "python": "3.12.7",
+  "torch": "2.15.0+cpu"
+}
